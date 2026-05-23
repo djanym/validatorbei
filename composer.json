@@ -18,6 +18,8 @@
     "psr-4": {
       "Ricubai\\Validatorbei\\": "packages/"
     },
-    "files": ["packages/functions.php"]
+    "files": [
+      "packages/functions.php"
+    ]
   }
 }
